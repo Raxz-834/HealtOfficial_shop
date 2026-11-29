@@ -2,3 +2,15 @@
 @media(max-width:900px){.nav nav{display:none}.section-shell{padding-left:22px;padding-right:22px}.hero{grid-template-columns:1fr;padding-top:50px;gap:55px}.hero-visual{max-width:700px}.floating-note{left:12px}.intro-content,.ingredient-layout,.routine,.legal-head{grid-template-columns:1fr}.benefit-grid{grid-template-columns:1fr}.benefit-card{min-height:240px}.ingredient-list{margin-top:55px}.routine{gap:60px}.legal-head{gap:10px}.legal-grid{grid-template-columns:1fr}.legal-card img{height:auto}.cta-actions{flex-direction:column;align-items:center}footer{grid-template-columns:1fr}footer>div:nth-of-type(2){justify-content:flex-start}footer small{grid-column:auto}}
 @media(max-width:560px){.nav{height:70px;padding:0 18px}.nav .button{font-size:0;width:44px;height:44px;padding:0}.nav .button:after{content:"WA";font-size:.8rem}.hero{min-height:auto;padding-top:45px}.hero-actions{align-items:flex-start;flex-direction:column;gap:18px}.mini-facts{gap:20px}.mini-facts strong{font-size:1.3rem}.hero-visual>img{border-radius:35% 35% 18px 18px}.floating-note{position:relative;left:auto;bottom:auto;margin:-25px 15px 0}.intro,.routine,.cta{padding-top:85px;padding-bottom:85px}.ingredients,.legal{padding:85px 0}.marquee div{font-size:.78rem;text-align:left;padding-left:15px}.legal-foot{line-height:1.6}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+
+.catalog{padding-top:80px;padding-bottom:24px}
+.catalog h2,.catalog h3{color:#67294f}
+.catalog h3{font-size:1.6rem;margin-top:42px}
+.catalog-poster{display:block;width:min(100%,360px);margin-top:26px;text-decoration:underline}
+.catalog-poster img{height:auto;border-radius:16px;margin-bottom:10px}
+.catalog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:16px}
+.catalog-grid article{display:flex;flex-direction:column;align-items:flex-start;padding:22px;border:1px solid #e6d1de;border-radius:16px;background:#fff6fa}
+.catalog-grid h4{margin:0;font-size:1.12rem}
+.catalog-grid p{flex:1;line-height:1.55}
+.catalog-grid .button{background:#67294f}
+.catalog-grid .button:hover{background:#813565}
